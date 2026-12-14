@@ -1,0 +1,5 @@
+setting,kind,mean_event_recall,labelled_events
+paper,contextual,0.6356589147286822,43
+paper,point,0.8010752688172043,62
+tuned,contextual,0.5271317829457365,43
+tuned,point,0.8225806451612904,62

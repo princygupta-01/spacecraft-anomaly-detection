@@ -1,0 +1,5 @@
+setting,spacecraft,mean_event_recall,labelled_events
+paper,MSL,0.5925925925925926,36
+paper,SMAP,0.8067632850241545,69
+tuned,MSL,0.5277777777777778,36
+tuned,SMAP,0.7922705314009661,69
