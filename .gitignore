@@ -1,0 +1,13 @@
+venv/
+__pycache__/
+*.pyc
+data/
+downloads/
+models/
+models_v1/
+models_v2/
+models_seed1/
+models_seed2/
+*.zip
+dashboard_data/
+results.csv
