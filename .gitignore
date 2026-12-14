@@ -11,3 +11,4 @@ models_seed2/
 *.zip
 dashboard_data/
 results.csv
+src/

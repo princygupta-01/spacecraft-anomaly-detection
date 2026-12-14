@@ -71,3 +71,5 @@ in `data/train`, `data/test` and `data/labeled_anomalies.csv`, then:
     python baselines.py     # baseline table
     python autoencoder.py   # autoencoder, seeds 0-2
     python tune.py          # threshold tuning (after ensemble.py)
+
+Saved per-channel results are in the `results/` folder.
